@@ -15,7 +15,7 @@ De website scoort laag op het gedeelte "Largest Contentful Paint" met een tijd v
 ![image](https://github.com/Mossati/break-the-web/assets/47789542/6e48e22f-df23-443a-bcd5-b45426382516)
 
 ### Mobile
-De website heeft een score van 43 op performance voor de mobile versie.
+De website heeft een score van 42 op performance voor de mobile versie.
 
 ![image](https://github.com/Mossati/break-the-web/assets/47789542/e93e3887-4094-443e-b273-d0071c5d206f)
 
