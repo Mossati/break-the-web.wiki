@@ -24,6 +24,10 @@ de laad tijd te traag.
 ![image](https://github.com/Mossati/break-the-web/assets/47789542/c809f412-897e-4b47-8cac-f1af6c5eeb21)
 
 ## Custom fonts/Icon fonts
+De Lamborghini website maakt gebruik van backup fonts voor als hun eigen custom font niet kan worden ingeladen.
+De fonts die ze gebruiken zijn: Roboto, Helvetica Neue, Arial.
 
+![image](https://github.com/Mossati/break-the-web/assets/47789542/803800b5-0203-4bf4-9529-bb1a226eefd3)
 
 ## Content/Ad blockers
+De website maakt geen gebruik van pop-ups of advertenties op de pagina dus die kunnen ook niet worden uitgezet.
