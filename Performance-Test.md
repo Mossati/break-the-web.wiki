@@ -11,6 +11,11 @@ De website heeft een score van 83 op performance voor de desktop versie.
 
 ![image](https://github.com/Mossati/break-the-web/assets/47789542/4f299b1d-9957-4f0c-9077-b81bc203e6b5)
 
+Javascript code is te groot waardoor pagina trager laad.
+
+![image](https://github.com/Mossati/break-the-web/assets/47789542/02a6205e-425c-4563-a0c8-f158b0a4a606)
+
+
 De website scoort laag op het gedeelte "Largest Contentful Paint" met een tijd van 2,6s.
 ![image](https://github.com/Mossati/break-the-web/assets/47789542/6e48e22f-df23-443a-bcd5-b45426382516)
 
